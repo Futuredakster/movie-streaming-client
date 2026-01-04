@@ -1,0 +1,253 @@
+.admin-actions {
+  margin-bottom: 1.5rem;
+}
+
+.admin-review-btn {
+  background: linear-gradient(135deg, #4caf50 0%, #45a049 100%);
+  color: white;
+  text-decoration: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+  display: inline-block;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.admin-review-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(76, 175, 80, 0.3);
+}
+
+.movie-details-container {
+  min-height: 80vh;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  padding: 2rem 0;
+}
+
+.back-link {
+  display: inline-block;
+  color: #667eea;
+  text-decoration: none;
+  font-weight: 500;
+  margin-bottom: 2rem;
+  padding: 0.5rem 1rem;
+  border: 2px solid #667eea;
+  border-radius: 5px;
+  transition: all 0.2s;
+}
+
+.back-link:hover {
+  background: #667eea;
+  color: white;
+}
+
+.movie-details {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 3rem;
+  background: white;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.movie-poster-large {
+  position: relative;
+}
+
+.movie-poster-large img {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.movie-info-detailed {
+  padding-left: 1rem;
+}
+
+.movie-title-large {
+  font-size: 2.5rem;
+  margin: 0 0 0.5rem 0;
+  color: #333;
+  font-weight: bold;
+}
+
+.movie-year-large {
+  font-size: 1.2rem;
+  color: #666;
+  margin: 0 0 1.5rem 0;
+}
+
+.movie-genres-large {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+}
+
+.genre-tag-large {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 25px;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.ratings-section {
+  background: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 10px;
+  margin-bottom: 2rem;
+}
+
+.rating-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #eee;
+}
+
+.rating-item:last-child {
+  border-bottom: none;
+}
+
+.rating-item.admin {
+  background: rgba(76, 175, 80, 0.1);
+  padding: 0.75rem;
+  border-radius: 5px;
+  border: none;
+  margin-top: 0.5rem;
+}
+
+.rating-label {
+  font-weight: 600;
+  color: #555;
+}
+
+.rating-value {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #333;
+}
+
+.plot-section {
+  margin-bottom: 2rem;
+}
+
+.plot-section h3 {
+  color: #333;
+  margin-bottom: 1rem;
+  font-size: 1.3rem;
+}
+
+.plot-section p {
+  line-height: 1.6;
+  color: #555;
+  font-size: 1rem;
+}
+
+.admin-review-section {
+  background: #e8f5e8;
+  padding: 1.5rem;
+  border-radius: 10px;
+  border-left: 4px solid #4caf50;
+  margin-bottom: 2rem;
+}
+
+.admin-review-section h3 {
+  color: #2e7d32;
+  margin-bottom: 1rem;
+}
+
+.admin-review-section p {
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 0.5rem;
+}
+
+.reviewer {
+  font-style: italic;
+  color: #666 !important;
+  font-size: 0.9rem !important;
+}
+
+.movie-meta {
+  background: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 10px;
+}
+
+.meta-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #eee;
+}
+
+.meta-item:last-child {
+  border-bottom: none;
+}
+
+.meta-label {
+  font-weight: 600;
+  color: #555;
+  min-width: 100px;
+}
+
+.meta-value {
+  color: #333;
+  text-align: right;
+  flex: 1;
+}
+
+@media (max-width: 968px) {
+  .movie-details {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    padding: 1.5rem;
+  }
+  
+  .movie-info-detailed {
+    padding-left: 0;
+  }
+  
+  .movie-title-large {
+    font-size: 2rem;
+  }
+  
+  .movie-poster-large img {
+    max-width: 300px;
+    margin: 0 auto;
+    display: block;
+  }
+}
+
+@media (max-width: 768px) {
+  .movie-details {
+    padding: 1rem;
+  }
+  
+  .movie-title-large {
+    font-size: 1.8rem;
+  }
+  
+  .ratings-section,
+  .admin-review-section,
+  .movie-meta {
+    padding: 1rem;
+  }
+  
+  .meta-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.25rem;
+  }
+  
+  .meta-value {
+    text-align: left;
+  }
+}
